@@ -1,4 +1,4 @@
-Undiscord Plus supports a few filters to filter which messages should be deleted
+Undiscord supports a few options to filter which messages should be deleted
 
 | Option         | Description                                                        |
 |----------------|--------------------------------------------------------------------|

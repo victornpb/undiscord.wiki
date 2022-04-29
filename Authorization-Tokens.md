@@ -1,6 +1,6 @@
 
-ℹ️ Normally you shouldn't need to do this, unless the automatic mode isn't working.
- Please do not do this 
+ℹ️ Normally you shouldn't need to do this, unless the automatic mode isn't working.  
+⚠️ If someone is asking you for your token, you're probably about to be hacked. ([Read](#Disclaimer))
 
 
 # Instructions
@@ -15,7 +15,7 @@
 ![Instruction graphic](https://user-images.githubusercontent.com/3372598/58374446-e5f7f800-7f2d-11e9-9db0-d1a723571d6d.png)
 
 ----
-
+#### Disclaimer
 # ⛔️ DO NOT SHARE YOUR AUTHORIZATION TOKEN! ⛔️
 
 Sharing your authorization token on the internet will give full access to your Discord account! [There are bots gathering credentials all over the internet](https://github.com/rndinfosecguy/Scavenger).

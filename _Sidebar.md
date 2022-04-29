@@ -6,3 +6,4 @@
   * [[Enabling Developer Mode]]
   * [[Filtering Messages]]
   * [[Search and Delete Delay]]
+  * [[Screenshot mode]]

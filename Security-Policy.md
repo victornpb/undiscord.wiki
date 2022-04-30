@@ -1,3 +1,5 @@
+# Security Policy
+
 Using third-party scripts means you trust that the script’s developer hasn’t inserted malicious functionality into the code and has secured it against attackers trying to do the same. You should never run code you don't trust.
 
 ## What I'm doing to ensure this is safe for users:

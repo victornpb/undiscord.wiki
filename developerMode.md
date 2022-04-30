@@ -1,6 +1,9 @@
-# Developer Mode
-If the `Copy ID` menu doesn't show up when right clicking:  
- - Enable developer mode in discord
-   Go to user **Settings** > **Appearance** in discord and enable **Developer mode**. 
+# Enabling Developer Mode
 
-   <img src="https://user-images.githubusercontent.com/3372598/58374693-fa3df400-7f31-11e9-9abd-ba17b9440326.png" width="100%"> 
+If the `Copy ID` option doesn't show up when right clicking users, channels, guilds, etc.
+## Instructions
+
+![](https://user-images.githubusercontent.com/3372598/165893394-33ab3345-2fc3-468f-8b30-b3c83ec94f27.png)
+
+1. Go to <kbd>User Settings</kbd>, <kbd>Advanced</kbd> in Discord 
+2. Enable the <kbd>Developer Mode</kbd> option

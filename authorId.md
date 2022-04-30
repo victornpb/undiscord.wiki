@@ -1,3 +1,4 @@
+# Author
 ## The easy way
 
  - Just click **Me** button next to "Author" in the popup window, 

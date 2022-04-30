@@ -1,5 +1,4 @@
-# Delete all messages in a Discord channel or DM
-
+# Copy paste script - Delete all messages in a Discord channel or DM
 
 **TLDR:** Watch this [40s video instructions](https://imgur.com/a/vYmDNSZ)
 

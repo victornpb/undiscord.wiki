@@ -1,4 +1,5 @@
- 
+# Deleting all messages automatically with the request data json
+
 <img width="1269" alt="Screen Shot 2022-04-29 at 3 18 17 AM" src="https://user-images.githubusercontent.com/3372598/165893972-6e422c8e-54eb-4a04-9a18-34dcebeac095.png">
 
 To delete all message from every (user) channel do following:

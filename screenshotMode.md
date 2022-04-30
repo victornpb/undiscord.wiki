@@ -1,4 +1,6 @@
-"Screenshot mode" is just a mode that it blanks out identifiable information from your screen, so you can take a screenshot without worrying about leaking your identity. It doesn't affect any function other than that.
+# Screenshot mode
+
+Screenshot mode" is just a mode that it blanks out identifiable information from your screen, so you can take a screenshot without worrying about leaking your identity. It doesn't affect any function other than that.
 
 I added this mode because people where posting screenshots of the logs and posting them online.
 

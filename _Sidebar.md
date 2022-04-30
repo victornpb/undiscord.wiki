@@ -1,15 +1,15 @@
-* [[Fields]]
-  * [[Authorization Token|authToken]]
-  * [[Author|authorId]]
-  * [[Guild and Channel IDs|channelId]]
-  * [[Message IDs|messageId]]
-  * [[User IDs|userId]]
-
-  * [[Enabling Developer Mode|developerMode]]
-  * [[Filtering Messages|filters]]
-  * [[Search and Delete Delay|delay]]
-  * [[Screenshot mode|screenshotMode]]
-
-  * [[Deleting all messages automatically]]
-
-* [[Security Policy]]
+ * Fields 
+    * [[Authorization Toke|authToken]]
+    * [[Author ID|authorId]]
+    * [[Channel ID|channelId]]
+    * [[Guild ID|channelId]]
+    * [[Delays|delay]]
+    * [[Filtering Messages|filters]]
+    * [[Message ID|messageId]]
+    * [[User ID|userId]]
+* Options
+    * [[importjson|importjson]]
+    * [[screenshotMode|screenshotMode]]
+ * [[Enabling Developer Mode|developerMode]]
+ * [[copy-paste-version|copy-paste-version]]
+ * [[Security Policy|Security-Policy]]

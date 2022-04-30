@@ -1,4 +1,5 @@
 # Filtering Messages
+
 Undiscord supports a few options to filter which messages should be deleted
 
 | Option         | Description                                                        |

@@ -13,5 +13,5 @@
 * Discord
     * [[Enabling Developer Mode|developerMode]]
 * Other
-    * [[copy-paste-version|copy-paste-version]]
+    * [[Old Copy/Paste version|copy-paste-version]]
     * [[Security Policy|Security-Policy]]

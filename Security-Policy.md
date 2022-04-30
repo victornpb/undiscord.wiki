@@ -24,12 +24,6 @@ While I have full control over what goes into [this repository][this_repo], I DO
 This means none of the conditions above applies if you're not using the [original][this_repo].  
 So make sure you check their code, and you trust the fork's author.
 
-#### DISCLAIMER
-
-> THE SOFTWARE AND ALL INFORMATION HERE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
->
-> By using any code or information provided here you are agreeing to all parts of the above Disclaimer.
-
   [this_repo]: https://github.com/victornpb/undiscord
   [forks]: https://github.com/victornpb/undiscord/network/members
   [greasyfork_url]: <https://greasyfork.org/en/scripts/406540-undiscord-delete-all-messages-in-a-discord-channel-or-dm-bulk-deletion> "Get Undiscord from GreasyFork"

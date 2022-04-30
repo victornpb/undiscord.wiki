@@ -1,4 +1,4 @@
-
+# Authorization Token
 ℹ️ Normally you shouldn't need to do this, unless the automatic mode isn't working.  
 ⚠️ If someone is asking you for your token, you're probably about to be hacked. ([Read](#Disclaimer))
 

@@ -8,3 +8,5 @@
   * [[Search and Delete Delay]]
   * [[Screenshot mode]]
   * [[Deleting all messages automatically]]
+
+* [[Security Policy]]

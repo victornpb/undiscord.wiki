@@ -7,9 +7,11 @@
     * [[Filtering Messages|filters]]
     * [[Message ID|messageId]]
     * [[User ID|userId]]
-* Options
-    * [[importjson|importjson]]
-    * [[screenshotMode|screenshotMode]]
- * [[Enabling Developer Mode|developerMode]]
- * [[copy-paste-version|copy-paste-version]]
- * [[Security Policy|Security-Policy]]
+* Features
+    * [[Import JSON|importjson]]
+    * [[Screenshot Mode|screenshotMode]]
+* Discord
+    * [[Enabling Developer Mode|developerMode]]
+* Other
+    * [[copy-paste-version|copy-paste-version]]
+    * [[Security Policy|Security-Policy]]

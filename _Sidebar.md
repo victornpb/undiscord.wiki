@@ -12,6 +12,8 @@
     * [[Screenshot Mode|screenshotMode]]
 * Guides
     * [[Enabling Developer Mode|developerMode]]
+    * [[How to delete the other person's messages|how-to-delete-other-persons-message]]
+    * [[Does this log messages?|does-this-log-messages]]
 * Other
     * [[Old Copy/Paste version|copy-paste-version]]
     * [[Security Policy|Security-Policy]]

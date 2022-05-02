@@ -10,7 +10,7 @@
 * Features
     * [[Import JSON|importjson]]
     * [[Screenshot Mode|screenshotMode]]
-* Discord
+* Guides
     * [[Enabling Developer Mode|developerMode]]
 * Other
     * [[Old Copy/Paste version|copy-paste-version]]

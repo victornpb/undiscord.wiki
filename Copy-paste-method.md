@@ -1,5 +1,3 @@
-# Delete all messages in a Discord channel or DM (Copy paste method)
-
 **TLDR:** Watch this [40s video instructions](https://imgur.com/a/vYmDNSZ)
 
 1. Select and Copy this script: [deleteDiscordMessages.js](https://raw.githubusercontent.com/victornpb/undiscord/master/deleteDiscordMessages.user.js)

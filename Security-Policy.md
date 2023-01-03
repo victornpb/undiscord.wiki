@@ -10,7 +10,7 @@ Using third-party scripts means you trust that the script’s developer hasn’t
 1. This is an [open-source][about-oss] project, it can be audited by anyone.
 1. It is officially distributed via [GreasyFork][greasyfork-url] and [OpenUserJS][openuserjs-url], so it can be independently audited, and reviewed.
    - I cannot edit or remove reviews there.
-   - You can see here [they actively moderate][greasyfork_moderation] and remove mallicious scripts.
+   - You can see here [they actively moderate][greasyfork-moderation] and remove mallicious scripts.
    - You can see all previous versions there.
 1. Undiscord will NOT use external dependencies or dynamically download scripts or make external requests.  
    It will only call the official Discord's API for the necessary core functionality.
@@ -36,5 +36,6 @@ That means the terms above ONLY apply if you're using the [original Undiscord][t
   [this-repo]: https://github.com/victornpb/undiscord
   [forks]: https://github.com/victornpb/undiscord/network/members
   [greasyfork-url]: <https://greasyfork.org/en/scripts/406540-undiscord-delete-all-messages-in-a-discord-channel-or-dm-bulk-deletion> "Get Undiscord from GreasyFork"
+  [greasyfork-moderation]: https://greasyfork.org/en/moderator_actions "GreasyFork Moderator actions Log"
   [openuserjs-url]: <https://openuserjs.org/scripts/victornpb/Undiscord_-_Delete_all_messages_in_a_Discord_channel_or_DM_(Bulk_deletion)> "Get Undiscord from OpenUserJS"
 

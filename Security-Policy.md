@@ -1,11 +1,11 @@
 # Security Policy
 
+> I'm a solo developer, and this is not a legal document.  
+> I just want to provide a bit of transparency to users.
+
 Using third-party scripts means you trust that the script’s developer hasn’t inserted malicious functionality into the code and has secured it against attackers trying to do the same. You should never run code you don't trust.
 
 ## What I'm doing to ensure this is safe for users:
-
-> I'm a solo developer, and this is not a legal document
-> I just want to provide a bit of transparency to users
 
 1. This is an [open-source][about-oss] project, it can be audited by anyone.
 1. It is officially distributed via [GreasyFork][greasyfork-url] and [OpenUserJS][openuserjs-url], so it can be independently audited, and reviewed.

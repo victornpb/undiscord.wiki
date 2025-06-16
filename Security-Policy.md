@@ -1,6 +1,7 @@
 # Security Policy
 
-> I'm a solo developer, and this is not a legal document.  
+> [!NOTE]
+> I'm a solo developer, and this is NOT a legal document.  
 > I just want to provide a bit of transparency to users.
 
 Using third-party scripts means you trust that the script’s developer hasn’t inserted malicious functionality into the code and has secured it against attackers trying to do the same. You should never run code you don't trust.
